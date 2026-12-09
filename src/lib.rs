@@ -1264,6 +1264,12 @@ mod tests {
         ],
         grammar_id: "abap",
         language_ids: ["abap"],
+        samples: [
+            &AbapParser::example("abap".to_string()).old,
+            &AbapParser::example("abap".to_string()).new,
+        ],
+        exported_grammar_id: AbapParser::grammar_id,
+        exported_language_ids: AbapParser::language_ids,
     }
 
     const SAMPLE: &str = "REPORT zmyreport.\n\
